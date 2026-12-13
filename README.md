@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/thefuadabdullah"><img src="https://img.shields.io/badge/LinkedIn-thefuadabdullah-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/thefuadabdullah"><img src="https://img.shields.io/badge/X-%40thefuadabdullah-090712?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
   <a href="mailto:hellofuadabdullah@gmail.com"><img src="https://img.shields.io/badge/Email-hellofuadabdullah%40gmail.com-1E1B4B?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="Email" /></a>
 </p>
 
@@ -50,3 +51,4 @@ Open to **Backend Engineer** and **AI-Enabled Backend Engineer** roles (remote o
 
 - **Email:** [hellofuadabdullah@gmail.com](mailto:hellofuadabdullah@gmail.com)
 - **LinkedIn:** [linkedin.com/in/thefuadabdullah](https://www.linkedin.com/in/thefuadabdullah)
+- **X (Twitter):** [x.com/thefuadabdullah](https://x.com/thefuadabdullah)
